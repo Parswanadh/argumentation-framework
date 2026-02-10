@@ -1,0 +1,36 @@
+{
+  "name": "argumentation-framework",
+  "version": "0.1.0",
+  "description": "A novel multi-agent architecture where truth emerges from adversarial debate, not consensus",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "scripts": {
+    "build": "tsc",
+    "test": "vitest",
+    "test:ui": "vitest --ui",
+    "example:simple": "tsx examples/simple-debate.ts",
+    "example:complex": "tsx examples/complex-debate.ts",
+    "dev": "tsx watch src/index.ts"
+  },
+  "keywords": [
+    "multi-agent",
+    "argumentation",
+    "debate",
+    "adversarial",
+    "ai",
+    "llm",
+    "bayesian"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.32.1",
+    "openai": "^4.73.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.13.4",
+    "tsx": "^4.19.3",
+    "typescript": "^5.7.3",
+    "vitest": "^3.0.6"
+  }
+}
